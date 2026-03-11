@@ -1,0 +1,13 @@
+{
+  "name": "yj-ai-tools",
+  "owner": {
+    "name": "AnyStories"
+  },
+  "plugins": [
+    {
+      "name": "yj-ai-tools",
+      "source": ".",
+      "description": "YJ AI Tools - Claude Code plugin collection for AnyStories team"
+    }
+  ]
+}
